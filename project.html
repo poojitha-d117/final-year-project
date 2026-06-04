@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimizing Battery Performance in Electric Vehicles through Predictive Modeling</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Orbitron Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/style.css" />
+</head>
+
+<body>
+    <!-- Battery Wave Background -->
+    <div class="battery-background"></div>
+    <div class="battery-overlay" id="batteryOverlay"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo"><i class="fas fa-battery-full mr-2"></i>BatteryOptima</a>
+            <div class="menu-toggle" id="mobileMenu">☰</div>
+            <div class="nav-menu" id="navMenu">
+                <div class="datetime">
+                    <span class="wave-loader"></span>
+                    <span id="datetime"></span>
+                </div>
+                <a href="/" class="nav-btn"><i class="fas fa-home mr-1"></i>Home</a>
+                <a href="userLoginForm" class="nav-btn"><i class="fas fa-user mr-1"></i>User</a>
+                <a href="adminLoginForm" class="nav-btn"><i class="fas fa-user-shield mr-1"></i>Admin</a>
+                <a href="userRegisterForm" class="nav-btn"><i class="fas fa-user-plus mr-1"></i>Register</a>
+                <a href="#about" class="nav-btn"><i class="fas fa-info-circle mr-1"></i>About Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 text-white">Optimizing Battery Performance</h1>
+            <p class="text-lg md:text-xl mb-6 text-white">Enhancing Electric Vehicle Efficiency with Predictive Modeling</p>
+        </div>
+    </section>
+    <div class="floating-icons" id="floatingIcons"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <section id="about" class="section-card">
+            <h2>📘 About BatteryOptima</h2>
+            <p>
+                BatteryOptima is a cutting-edge platform that leverages predictive modeling to optimize battery performance in electric vehicles. By analyzing battery data, we enhance efficiency, extend battery life, and improve overall vehicle performance.
+            </p>
+        </section>
+
+        <section id="how-it-works" class="section-card">
+            <h2>⚙️ How It Works</h2>
+            <ul style="text-align: left; max-width: 1000px; margin: 20px auto;">
+                <li><strong>Data Collection:</strong> Gathers real-time battery performance metrics from electric vehicles.</li>
+                <li><strong>Data Processing:</strong> Analyzes battery health, charge cycles, and environmental factors.</li>
+                <li><strong>Predictive Modeling:</strong> Uses machine learning to forecast battery degradation and optimize usage.</li>
+                <li><strong>Real-Time Insights:</strong> Delivers actionable recommendations to drivers and manufacturers.</li>
+            </ul>
+        </section>
+
+        <section id="features" class="section-card">
+            <h2>🚀 Features</h2>
+            <ul style="text-align: left; max-width: 1000px; margin: 20px auto;">
+                <li>Accurate battery health predictions.</li>
+                <li>Real-time performance optimization dashboard.</li>
+                <li>Secure admin portal for managing vehicle data.</li>
+                <li>Explainable AI for transparent battery insights.</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-gradient" style="color: #ccc;">
+        <div class="container mx-auto text-center">
+            <p class="text">© 2025 BatteryOptima. All rights reserved.</p>
+        </div>
+    </footer>
