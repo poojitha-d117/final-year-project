@@ -1,0 +1,154 @@
+</html>
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Transplantation - User Dashboard</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Orbitron Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <!-- Organ Background -->
+    <div class="organ-background"></div>
+    <div class="organ-overlay" id="organOverlay"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo"><i class="fas fa-battery-full mr-2"></i>BatteryOptima</a>
+            <div class="menu-toggle" id="mobileMenu">☰</div>
+            <div class="nav-menu" id="navMenu">
+                <div class="datetime">
+                    <span class="wave-loader"></span>
+                    <span id="datetime"></span>
+                </div>
+                <a href="userHome" class="nav-btn"><i class="fas fa-home mr-1"></i>Home</a>
+                <a href="training" class="nav-btn"><i class="fas fa-book mr-1"></i>Training</a>
+                <a href="prediction" class="nav-btn"><i class="fas fa-chart-line mr-1"></i>Prediction</a>
+                <a href="log" class="nav-btn"><i class="fas fa-sign-out-alt mr-1"></i>Logout</a>
+                <a href="#about" class="nav-btn"><i class="fas fa-info-circle mr-1"></i>About Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 text-white">User Dashboard</h1>
+            <p class="text-lg md:text-xl mb-6 text-white">Access Your Transplant Profile, Explore Training Resources,
+                and Request Compatibility Predictions</p>
+
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <section id="user-overview" class="section-card">
+            <h2><i class="fas fa-user"></i> User Overview</h2>
+            <p>
+                Welcome to your BatteryOptima User Dashboard. Here, you can monitor your electric vehicle's battery performance, access optimization recommendations, and request AI-driven predictions for battery health to maximize efficiency.
+            </p>
+        </section>
+    
+        <section id="key-features" class="section-card">
+            <h2><i class="fas fa-star"></i> Key Features</h2>
+            <ul>
+                <li><strong>Profile Management:</strong> Update your vehicle and battery details securely.</li>
+                <li><strong>Optimization Resources:</strong> Access guides and insights on battery maintenance.</li>
+                <li><strong>Prediction Tool:</strong> Get ML-based predictions for battery health and performance.</li>
+                <li><strong>Progress Tracking:</strong> Monitor your battery's status and optimization progress.</li>
+            </ul>
+        </section>
+    
+        <section id="user-tools" class="section-card">
+            <h2><i class="fas fa-tools"></i> User Tools</h2>
+            <ul>
+                <li>Real-time updates on your battery performance status.</li>
+                <li>Interactive tutorials for understanding ML predictions.</li>
+                <li>Secure communication with support teams.</li>
+                <li>Personalized notifications for critical battery updates.</li>
+            </ul>
+        </section>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer-gradient">
+        <div class="container mx-auto text-center">
+            <p class="text">© 2025 BatteryOptima. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Internal Styles -->
+    <style>
+        .main-content {
+            max-width: 1300px;
+            margin: 120px auto 60px;
+            padding: 0 20px;
+        }
+    
+        .section-card {
+            background: rgba(26, 60, 52, 0.95); /* Deep green for techy feel */
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 1300px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+        }
+    
+        .section-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+    
+        .section-card h2 {
+            font-size: 1.8rem;
+            color: #4CAF87; /* Bright green for headings */
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+    
+        .section-card h2 i {
+            margin-right: 10px;
+            color: #4CAF87; /* Bright green for icons */
+        }
+    
+        .section-card p,
+        .section-card li {
+            font-size: 1.1rem;
+            color: #D4E6E2; /* Mint for text */
+        }
+    
+        .section-card ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    
+        .section-card li::before {
+            content: "⚡"; /* Battery icon for energy theme */
+            margin-right: 10px;
+            color: #4CAF87; /* Bright green */
+        }
+    
+        .footer-gradient {
+            padding: 20px;
+            background: linear-gradient(135deg, #1A3C34, #1A2526); /* Deep green to charcoal */
+            color: #D4E6E2; /* Mint for text */
+            text-align: center;
+        }
+    
+        .footer-gradient p {
+            font-size: 0.9rem;
+        }
+    </style>
